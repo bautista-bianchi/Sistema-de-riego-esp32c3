@@ -31,7 +31,6 @@ La PC se conecta por el USB nativo de la placa (periférico USB-Serial/JTAG).
 | `main/adc.S` | ASM | `adc_leer`: lectura de un canal llamando al driver `adc_oneshot_read` |
 | `main/uart.S` | ASM | `uart_send` / `uart_puts`: envío a la PC escribiendo directo en los registros del USB-Serial/JTAG |
 | `main/riego.h` | C / ASM | Constantes compartidas y prototipos |
-| `pruebas/main_pruebas.c` | C | Pruebas de cada función en assembler (no se compila por defecto) |
 
 ## Compilar y flashear
 

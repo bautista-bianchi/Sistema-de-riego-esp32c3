@@ -68,7 +68,7 @@ addi a0, zero, 0
 ret
 
 .align 2
-
+# 
 #decidir_estado(suelo_seco (a0), hay_agua(a1))
 
 decidir_estado:
